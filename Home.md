@@ -48,7 +48,7 @@ LiveConnect is a Vancouver-based startup looking to take the complexity out of y
 * A yet unknown Web based interface for restaurants to manage bookings 
 
 ## Relevant Ethical Principles
-**1.01. **Accept full responsibility for their own work.
+**1.01.** Accept full responsibility for their own work.
 
 **2.01.** Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
 
