@@ -50,16 +50,16 @@ LiveConnect is a Vancouver-based startup looking to take the complexity out of y
 ## Relevant Ethical Principles
 **1.01. **Accept full responsibility for their own work.
 
-**2.01. **Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+**2.01.** Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
 
-**3.02. **Ensure proper and achievable goals and objectives for any project on which they work or propose.
+**3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
-**3.13. **Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.
+**3.13.** Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.
 
-**6.09. **Ensure that clients, employers, and supervisors know of the software engineer’s commitment to this Code of ethics, and the subsequent ramifications of such commitment.
+**6.09.** Ensure that clients, employers, and supervisors know of the software engineer’s commitment to this Code of ethics, and the subsequent ramifications of such commitment.
 
-**7.03. **Credit fully the work of others and refrain from taking undue credit.
+**7.03.** Credit fully the work of others and refrain from taking undue credit.
 
-**7.04. **Review the work of others in an objective, candid, and properly-documented way.
+**7.04.** Review the work of others in an objective, candid, and properly-documented way.
 
-**8.04. **Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+**8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
