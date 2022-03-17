@@ -19,7 +19,7 @@ Jhoseph is satisfied with the progress he made working with the Map features. Ho
 
 Jon has been struggling to work on the project due to illness and other classes taking up most of his schedule. He’s been struggling to get his part done and is turning in most of his stuff right before the deadline. Jon is determined to figure out a schedule which allows him to give proper time towards the project within his busy schedule. Jon feels he has been letting his team down and plans to make up for the struggles he’s been having.
 
-Corey 
+The progress this sprint for Corey was filled with errors and hard stops. A lot of the errors still stem from integration of the different features. Corey found that adding any different features would make a couple of hours of work for him. With the sort week though Corey was happy with the features that he was able to include in the actual messagekit include images being able to be sent as well as making sure the group message was coded for multiple people. Corey understands that this sprint would not be the best as it was short and over midterm week. Overall was an okay sprint for Corey but not up to his current expectations for himself.
 
 ## Problems Encountered
 Jacob was struggling when figuring out how to make the polling feature. So he asked for help from his professors that taught him more about app development. After getting in touch with professor Dulimarta, Jacob was able to make a rough outline of how to attack this problem. Jacob believes that his work is on the right track but still has some bugs to it so his work will be committed to the bug branch of development in the Github Repo tonight. He is hopeful that the problem can be solved within the coming sprint
@@ -28,7 +28,7 @@ Jhoseph was having problems with showing current user location, display places a
 
 The main problem Jon faced was he never created a website before and it was definitely a steep learning curve for him. He ran into many issues getting the formatting and links to look and run properly. Jon had done some work in a previous class with web development but he plans on doing more research to allow him to create the best website he can and have a website that users will enjoy using. There has been many speed bumps in the project so far but Jon plans to go all out in the last couple of weeks in hope to prevent any future issues from arising. 
 
-Corey
+A lot of Corey’s problems came from integration errors and timing. The sprint was only a week long which was hard to try and tackle some of the big problems that Corey had planned. Integration is one of the things that will always present new errors to Corey as every new feature added requires different care which causes different research. This is something that will continue to be a problem but Corey will be consistent in trying to solve these problems in a timely manner and streamlining the integration progress.
 
 ##Projected Progress
 Jacob is hopeful for the next sprint to complete the main functionalities of the app with more features being added. Jacob expects to finish all functionalities of the polling feature within the next sprint. Jacob is prepared for the group to make finishing strides within the upcoming sprint to make a more functional and user friendly app for public use and polish existing features of the app. 
@@ -37,7 +37,7 @@ Jhoseph expects to to finish Notification Services features along with its subfe
 
 The team decided to split up the work into different features. Each member was assigned to create or update a feature of the app. The progress made on the app has been great with each member doing their part. Jon believes that he will be able to put more time in focusing on making progress on the project with his schedule becoming less busy. Overall, Jon is pleased with the progress on the app but feels he needs to do more to help the team out and get his parts done quicker. 
 
-Corey
+Corey expects the next sprint to get back on track for him unlike this short last sprint. There are no midterms or other projects to be focused on so a lot more energy can be put into finalizing more integration and getting the application into a working state with all of the finished features up to date.
 
 ## Update of Burndown Chart
 While the team wasn’t close to their expected burndown as they would like, the main reason behind it was failing to mark a task complete as soon as it was done within the original sprint time frame. There were also some outside factors that played a part in completing the tasks at hand. Since the sprint deadline was moved to wednesday instead of monday, the sprint burndown chart is slightly skewed as some tasks were finished within the last few days of the sprint but the burndown chart does not accurately represent that. The team plans to be more on top of closing tasks as soon as they are finished. Since most of the tasks were shown to be completed last second, the team also plans to split the tasks into smaller detail tasks to the main task. Allowing for things to be closed earlier and not at the last minute.
