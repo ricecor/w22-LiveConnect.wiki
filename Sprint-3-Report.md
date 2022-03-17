@@ -30,7 +30,7 @@ The main problem Jon faced was he never created a website before and it was defi
 
 A lot of Corey’s problems came from integration errors and timing. The sprint was only a week long which was hard to try and tackle some of the big problems that Corey had planned. Integration is one of the things that will always present new errors to Corey as every new feature added requires different care which causes different research. This is something that will continue to be a problem but Corey will be consistent in trying to solve these problems in a timely manner and streamlining the integration progress.
 
-##Projected Progress
+## Projected Progress
 Jacob is hopeful for the next sprint to complete the main functionalities of the app with more features being added. Jacob expects to finish all functionalities of the polling feature within the next sprint. Jacob is prepared for the group to make finishing strides within the upcoming sprint to make a more functional and user friendly app for public use and polish existing features of the app. 
 
 Jhoseph expects to to finish Notification Services features along with its subfeatures by the end of the upcoming sprint since Sprint 4 focus mainly in polishing features, and fixing any bugs. He believes the group will be in better shape.
