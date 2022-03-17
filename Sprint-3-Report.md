@@ -1,0 +1,1 @@
+Sprint 3 Report PDF: [here](https://github.com/ricecor/w22-LiveConnect/blob/Documentation/Sprint%203%20Report.pdf).
