@@ -2,7 +2,7 @@
 
 ## Team: Corey Rice, Jacob Stone, Jhoseph Ruiz
 
-Sponsor: Franklin Wong
+### Sponsor: Franklin Wong
 
 Abstract:
 
