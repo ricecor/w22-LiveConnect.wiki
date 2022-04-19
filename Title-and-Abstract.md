@@ -1,3 +1,4 @@
+PDF version: [here](https://github.com/ricecor/w22-LiveConnect/blob/Documentation/Formatted%20Abstract%20Template.pdf)
 # LiveConnect, A Social Gathering App
 
 ## Team: Corey Rice, Jacob Stone, Jhoseph Ruiz
