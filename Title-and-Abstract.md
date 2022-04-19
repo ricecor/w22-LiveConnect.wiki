@@ -1,4 +1,4 @@
-LiveConnect, A Social Gathering App
+# LiveConnect, A Social Gathering App
 
 Team: Corey Rice, Jacob Stone, Jhoseph Ruiz
 
